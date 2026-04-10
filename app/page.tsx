@@ -60,6 +60,7 @@ export default function Home() {
             Documentation
           </a>
         </div>
+        <h1>THANKING YOU</h1>
       </main>
     </div>
   );
